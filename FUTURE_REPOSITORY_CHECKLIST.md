@@ -2,7 +2,9 @@
 
 Use this baseline when creating or opening another public repository under
 `codegeist-ai`. Check inherited defaults as well as files stored directly in the
-new repository.
+new repository. Read [`GITHUB_ACCOUNT_MODEL.md`](GITHUB_ACCOUNT_MODEL.md) first so
+the new repository fits the existing ownership, planning, release, and policy
+model.
 
 ## Purpose And Ownership
 
@@ -18,6 +20,9 @@ new repository.
 - [ ] Confirm that effective contribution, conduct, security, support, Issue,
   and pull request files come from `codegeist-ai/.github` or deliberate local
   overrides.
+- [ ] If any local `.github/ISSUE_TEMPLATE/` file is added, copy or recreate every
+  shared form and contact link that should remain available because GitHub stops
+  inheriting the entire default issue-template directory.
 - [ ] Document one normal local check that contributors can run before a pull
   request.
 - [ ] Document the local `docs/tasks/.../task.md` format and how tasks link to

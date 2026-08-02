@@ -13,6 +13,7 @@ cd "$repo_root"
 required_files=(
   LICENSE
   README.md
+  GITHUB_ACCOUNT_MODEL.md
   CONTRIBUTING.md
   CODE_OF_CONDUCT.md
   SECURITY.md
@@ -72,6 +73,11 @@ fi
 
 [[ ! -e profile/README.md ]] || {
   printf 'Personal profile content must live in codegeist-ai/codegeist-ai.\n' >&2
+  exit 1
+}
+
+grep -Fq 'GITHUB_ACCOUNT_MODEL.md' README.md || {
+  printf 'README.md must link the canonical GitHub account model.\n' >&2
   exit 1
 }
 
