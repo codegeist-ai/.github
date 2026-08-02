@@ -5,6 +5,11 @@ This is the public GitHub `.github` repository for the personal account
 community-health files used by public Codegeist repositories when a repository
 does not provide its own version.
 
+Start with [`GITHUB_ACCOUNT_MODEL.md`](GITHUB_ACCOUNT_MODEL.md) for the complete
+explanation of why both `.github` and `codegeist-ai/codegeist-ai` exist, what each
+public repository owns, and how planning, releases, policies, checks, and branch
+protection work together.
+
 Repository-specific files take precedence over these defaults. Maintainers
 should keep local instructions when a project needs different build, release,
 support, or security details.
@@ -26,6 +31,8 @@ account.
   provide shared issue and pull request templates.
 - [`FUTURE_REPOSITORY_CHECKLIST.md`](FUTURE_REPOSITORY_CHECKLIST.md) is the
   baseline for new public repositories.
+- [`GITHUB_ACCOUNT_MODEL.md`](GITHUB_ACCOUNT_MODEL.md) is the canonical account,
+  repository, planning, release, and maintenance model.
 
 ## Normal Check
 

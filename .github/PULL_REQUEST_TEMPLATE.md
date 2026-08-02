@@ -1,7 +1,7 @@
 ## Tracking
 
 - Repository Issue: <!-- Link the Issue in the repository that owns this change. -->
-- Canonical task or exception: <!-- Link docs/tasks/.../task.md. Only for a tiny policy/profile/docs fix in .github or codegeist-ai/codegeist-ai, write "No local task needed: <reason>". -->
+- Canonical task or exception: <!-- Link the applicable task under docs/tasks/. If the owning repository's guide permits no new task, write "No local task needed: <maintainer-approved reason>". -->
 
 ## Summary
 
@@ -14,7 +14,7 @@
 ## Impact Checklist
 
 - [ ] I did not include credentials, tokens, sensitive configuration, or private security details.
-- [ ] I linked the canonical task, or this is an eligible `.github` or `codegeist-ai/codegeist-ai` fix and I explained why no local task is needed.
+- [ ] I linked the applicable canonical task, or the owning repository permits no new task and I recorded the maintainer-approved reason.
 - [ ] I assessed security implications and used private reporting where required.
 - [ ] I assessed whether documentation, tests, or repository-specific checks need updates.
 - [ ] I assessed whether a generated `release` branch needs an update.
