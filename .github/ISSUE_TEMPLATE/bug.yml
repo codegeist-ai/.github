@@ -1,0 +1,64 @@
+name: Bug report
+description: Report a reproducible problem in a Codegeist repository
+title: "[Bug]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a problem. Do not include credentials, tokens,
+        private keys, personal data, sensitive configuration, or vulnerability
+        details. Report security issues privately through the repository's
+        Security tab or the shared security policy.
+  - type: input
+    id: repository
+    attributes:
+      label: Repository
+      description: Which Codegeist repository contains the problem?
+      placeholder: https://github.com/codegeist-ai/repository-name
+    validations:
+      required: true
+  - type: textarea
+    id: environment
+    attributes:
+      label: Environment
+      description: Include relevant version, commit, operating system, runtime, and tool versions.
+      placeholder: Version or commit, OS, runtime, and relevant tool versions
+    validations:
+      required: true
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Reproduction
+      description: Provide the smallest deterministic steps that reproduce the problem.
+      placeholder: |
+        1. Run ...
+        2. Configure ...
+        3. Observe ...
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      description: What should have happened?
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      description: What happened instead? Redact all sensitive data from logs and screenshots.
+    validations:
+      required: true
+  - type: textarea
+    id: additional
+    attributes:
+      label: Additional context
+      description: Add non-sensitive links, logs, screenshots, or related Issues if useful.
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety check
+      options:
+        - label: I removed secrets and sensitive data, and this is not a public security report.
+          required: true

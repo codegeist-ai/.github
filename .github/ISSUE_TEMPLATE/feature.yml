@@ -1,0 +1,45 @@
+name: Feature request
+description: Propose a focused outcome for a Codegeist repository
+title: "[Feature]: "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Describe the outcome and why it matters. Do not include credentials,
+        tokens, private keys, personal data, sensitive configuration, or
+        vulnerability details.
+  - type: input
+    id: repository
+    attributes:
+      label: Repository
+      description: Which Codegeist repository should own this work?
+      placeholder: https://github.com/codegeist-ai/repository-name
+    validations:
+      required: true
+  - type: textarea
+    id: outcome
+    attributes:
+      label: Desired outcome
+      description: Describe the user-visible result, not only an implementation.
+      placeholder: A user can ...
+    validations:
+      required: true
+  - type: textarea
+    id: motivation
+    attributes:
+      label: Motivation
+      description: What problem does this solve, and who benefits?
+    validations:
+      required: true
+  - type: textarea
+    id: context
+    attributes:
+      label: Context and alternatives
+      description: Add relevant constraints, examples, related Issues, or alternatives considered.
+  - type: checkboxes
+    id: safety
+    attributes:
+      label: Safety check
+      options:
+        - label: I removed secrets and sensitive data, and this is not a public security report.
+          required: true
