@@ -81,4 +81,21 @@ grep -Fq 'GITHUB_ACCOUNT_MODEL.md' README.md || {
   exit 1
 }
 
+required_model_links=(
+  https://github.com/codegeist-ai/codegeist
+  https://github.com/codegeist-ai/codegeist-os
+  https://github.com/codegeist-ai/codegeist-llm
+)
+for url in "${required_model_links[@]}"; do
+  grep -Fq "$url" GITHUB_ACCOUNT_MODEL.md || {
+    printf 'GITHUB_ACCOUNT_MODEL.md is missing repository: %s\n' "$url" >&2
+    exit 1
+  }
+done
+
+grep -Fq 'The expected current state is seven public repositories.' GITHUB_ACCOUNT_MODEL.md || {
+  printf 'GITHUB_ACCOUNT_MODEL.md must record the seven-repository account state.\n' >&2
+  exit 1
+}
+
 printf 'Community checks passed.\n'
